@@ -4,6 +4,8 @@ payload:
 - DOMAIN-SUFFIX,dlsite.jp
 - DOMAIN-SUFFIX,ci-en.net
 - DOMAIN-SUFFIX,ci-en.jp
+- DOMAIN-SUFFIX,dlsitenews.com
+- DOMAIN-SUFFIX,dlsitestudio.com
 
 # ===== FANZA =====
 - DOMAIN-SUFFIX,fanza.jp
