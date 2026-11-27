@@ -1,12 +1,16 @@
 payload:
 # ===== DLsite =====
+- DOMAIN-SUFFIX,chobit.cc
 - DOMAIN-SUFFIX,dlsite.com
 - DOMAIN-SUFFIX,dlsite.jp
 - DOMAIN-SUFFIX,ci-en.net
 - DOMAIN-SUFFIX,ci-en.jp
 - DOMAIN-SUFFIX,dlsitenews.com
 - DOMAIN-SUFFIX,dlsitestudio.com
-
+- DOMAIN-SUFFIX,dlaf.jp
+- DOMAIN-SUFFIX,dlsite.com.tw
+- DOMAIN-SUFFIX,nijiyome.jp
+- DOMAIN-SUFFIX,triokini.com
 # ===== FANZA =====
 - DOMAIN-SUFFIX,fanza.jp
 
