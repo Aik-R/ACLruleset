@@ -13,4 +13,4 @@ payload:
 #- DOMAIN-KEYWORD,.sooplive.
 - DOMAIN-KEYWORD,.nulla.
 - DOMAIN-KEYWORD,.maj-soul.
-- DOMAIN-SUFFIX,live.mmf.moe
+- DOMAIN-SUFFIX,mmf.moe
