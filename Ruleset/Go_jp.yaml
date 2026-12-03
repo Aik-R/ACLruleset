@@ -19,3 +19,5 @@ payload:
 - DOMAIN-SUFFIX,fromagee.jp
 
 - DOMAIN-SUFFIX,mangaseek.net
+# ===== 竟然不许 =====
+- DOMAIN-SUFFIX,magicrule.pages.dev
